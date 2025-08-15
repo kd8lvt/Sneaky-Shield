@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "sneaky_shield",
+  "version": "${version}",
+  "name": "Sneaky Shield",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "unlicense",
+  "icon": "assets/sneaky_shield/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.kd8lvt.sneaky_shield.client.SneakyShieldModDataGenerator"
+    ],
+    "client": [
+      "com.kd8lvt.sneaky_shield.client.SneakyShieldModClient"
+    ],
+    "main": [
+      "com.kd8lvt.sneaky_shield.SneakyShieldMod"
+    ]
+  },
+  "mixins": [
+    "sneaky_shield.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
